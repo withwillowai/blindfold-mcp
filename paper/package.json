@@ -1,0 +1,20 @@
+{
+  "name": "blindfold-paper",
+  "private": true,
+  "description": "The benchmark, the attacks and the results of the paper about Blindfold.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "bench": "node run.ts && node attack.ts",
+    "bench:public": "CORE=public npm run bench",
+    "tables:pilot": "STAGE=pilot SEEDS=1 LLM_KEY= node live.ts",
+    "tables": "LLM_KEY= node live.ts"
+  },
+  "dependencies": {
+    "gpt-tokenizer": "4.1.2",
+    "jsonata": "2.2.1"
+  }
+}

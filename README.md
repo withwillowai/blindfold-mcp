@@ -151,6 +151,8 @@ After a query, the agent gets one of a [fixed list of sentences](src/core/contra
 - **Field names.** A tool that uses customer names as field names shows them, unless you set `names`.
 - **You.** If you paste a result into the chat, the agent has it.
 
+The [`paper`](paper) folder has the benchmark and the attacks from the paper about Blindfold, with their results.
+
 Read [SECURITY.md](SECURITY.md) before you use it with sensitive data. Blindfold is young and hasn't had an independent audit.
 
 ## Contributing
