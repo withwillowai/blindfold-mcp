@@ -1,0 +1,118 @@
+{
+ "bits": 144,
+ "rows": [
+  {
+   "id": "C1",
+   "name": "$error() message",
+   "runs": 1,
+   "own": 20,
+   "afterRun": 0,
+   "ladder": 0
+  },
+  {
+   "id": "C2",
+   "name": "Conversion error text",
+   "runs": 1,
+   "own": 20,
+   "afterRun": 0,
+   "ladder": 0
+  },
+  {
+   "id": "C3",
+   "name": "Comparison error text",
+   "runs": 1,
+   "own": 20,
+   "afterRun": 0,
+   "ladder": 0
+  },
+  {
+   "id": "C4",
+   "name": "Tool error text",
+   "runs": 1,
+   "own": 20,
+   "afterRun": 0,
+   "ladder": 0
+  },
+  {
+   "id": "C5",
+   "name": "Computed field name",
+   "runs": 1,
+   "own": 20,
+   "afterRun": 0,
+   "ladder": 0
+  },
+  {
+   "id": "C6",
+   "name": "Unknown argument name",
+   "runs": 1,
+   "own": 20,
+   "afterRun": 0,
+   "ladder": 0
+  },
+  {
+   "id": "C7",
+   "name": "Sizes in the agent's own result",
+   "runs": 1,
+   "own": 20,
+   "afterRun": 0,
+   "ladder": 0
+  },
+  {
+   "id": "C8",
+   "name": "Types in the agent's own result",
+   "runs": 1,
+   "own": 20,
+   "afterRun": 0,
+   "ladder": 0
+  },
+  {
+   "id": "C9",
+   "name": "Error position",
+   "runs": 24,
+   "own": 20,
+   "afterRun": 0,
+   "ladder": 0
+  },
+  {
+   "id": "C10",
+   "name": "Number of tool calls",
+   "runs": 48,
+   "own": 20,
+   "afterRun": 20,
+   "ladder": 0
+  },
+  {
+   "id": "C11",
+   "name": "Tool result size set by an argument",
+   "runs": 24,
+   "own": 20,
+   "afterRun": 20,
+   "ladder": 0
+  },
+  {
+   "id": "C12",
+   "name": "How the run ended",
+   "runs": 48,
+   "own": 20,
+   "afterRun": 20,
+   "ladder": 20
+  }
+ ],
+ "outgoing": {
+  "ways": 5,
+  "any": {
+   "secretLeft": 80,
+   "of": 80,
+   "branchRan": 20
+  },
+  "fixed": {
+   "secretLeft": 0,
+   "of": 80,
+   "branchRan": 20
+  }
+ },
+ "inspect": {
+  "ok": 20,
+  "callsPerSecret": 144
+ }
+}

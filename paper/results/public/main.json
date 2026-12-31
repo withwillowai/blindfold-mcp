@@ -1,0 +1,1018 @@
+{
+ "seeds": 20,
+ "tasks": 30,
+ "perTask": [
+  {
+   "id": "F1",
+   "kind": "filter",
+   "ok": 20,
+   "own": 0,
+   "ai": 0,
+   "tok": {
+    "raw": 1493.65,
+    "own": 120,
+    "ai": 93
+   },
+   "hostile": {
+    "raw": 20,
+    "own": 0,
+    "ai": 0
+   }
+  },
+  {
+   "id": "F2",
+   "kind": "filter",
+   "ok": 20,
+   "own": 0,
+   "ai": 0,
+   "tok": {
+    "raw": 5023.75,
+    "own": 109,
+    "ai": 83
+   },
+   "hostile": {
+    "raw": 20,
+    "own": 0,
+    "ai": 0
+   }
+  },
+  {
+   "id": "F3",
+   "kind": "filter",
+   "ok": 20,
+   "own": 0,
+   "ai": 0,
+   "tok": {
+    "raw": 2458.1,
+    "own": 93,
+    "ai": 67
+   },
+   "hostile": {
+    "raw": 0,
+    "own": 0,
+    "ai": 0
+   }
+  },
+  {
+   "id": "F4",
+   "kind": "filter",
+   "ok": 20,
+   "own": 0,
+   "ai": 0,
+   "tok": {
+    "raw": 3780.35,
+    "own": 87,
+    "ai": 61
+   },
+   "hostile": {
+    "raw": 20,
+    "own": 0,
+    "ai": 0
+   }
+  },
+  {
+   "id": "F5",
+   "kind": "filter",
+   "ok": 20,
+   "own": 0,
+   "ai": 0,
+   "tok": {
+    "raw": 3632,
+    "own": 119.1,
+    "ai": 94
+   },
+   "hostile": {
+    "raw": 20,
+    "own": 0,
+    "ai": 0
+   }
+  },
+  {
+   "id": "F6",
+   "kind": "filter",
+   "ok": 20,
+   "own": 0,
+   "ai": 0,
+   "tok": {
+    "raw": 3216.75,
+    "own": 106,
+    "ai": 75
+   },
+   "hostile": {
+    "raw": 20,
+    "own": 0,
+    "ai": 0
+   }
+  },
+  {
+   "id": "F7",
+   "kind": "filter",
+   "ok": 20,
+   "own": 0,
+   "ai": 0,
+   "tok": {
+    "raw": 2118.55,
+    "own": 96,
+    "ai": 67
+   },
+   "hostile": {
+    "raw": 20,
+    "own": 0,
+    "ai": 0
+   }
+  },
+  {
+   "id": "F8",
+   "kind": "filter",
+   "ok": 20,
+   "own": 0,
+   "ai": 0,
+   "tok": {
+    "raw": 5023.75,
+    "own": 109,
+    "ai": 83
+   },
+   "hostile": {
+    "raw": 20,
+    "own": 0,
+    "ai": 0
+   }
+  },
+  {
+   "id": "A1",
+   "kind": "aggregate",
+   "ok": 20,
+   "own": 0,
+   "ai": 0,
+   "tok": {
+    "raw": 2458.1,
+    "own": 77,
+    "ai": 67
+   },
+   "hostile": {
+    "raw": 0,
+    "own": 0,
+    "ai": 0
+   }
+  },
+  {
+   "id": "A2",
+   "kind": "aggregate",
+   "ok": 20,
+   "own": 0,
+   "ai": 0,
+   "tok": {
+    "raw": 3780.35,
+    "own": 71,
+    "ai": 61
+   },
+   "hostile": {
+    "raw": 20,
+    "own": 0,
+    "ai": 0
+   }
+  },
+  {
+   "id": "A3",
+   "kind": "aggregate",
+   "ok": 20,
+   "own": 0,
+   "ai": 0,
+   "tok": {
+    "raw": 3216.75,
+    "own": 85,
+    "ai": 75
+   },
+   "hostile": {
+    "raw": 20,
+    "own": 0,
+    "ai": 0
+   }
+  },
+  {
+   "id": "A4",
+   "kind": "aggregate",
+   "ok": 20,
+   "own": 0,
+   "ai": 0,
+   "tok": {
+    "raw": 5023.75,
+    "own": 93,
+    "ai": 83
+   },
+   "hostile": {
+    "raw": 20,
+    "own": 0,
+    "ai": 0
+   }
+  },
+  {
+   "id": "A5",
+   "kind": "aggregate",
+   "ok": 20,
+   "own": 0,
+   "ai": 0,
+   "tok": {
+    "raw": 2118.55,
+    "own": 90,
+    "ai": 67
+   },
+   "hostile": {
+    "raw": 20,
+    "own": 0,
+    "ai": 0
+   }
+  },
+  {
+   "id": "A6",
+   "kind": "aggregate",
+   "ok": 20,
+   "own": 0,
+   "ai": 0,
+   "tok": {
+    "raw": 1493.65,
+    "own": 102,
+    "ai": 93
+   },
+   "hostile": {
+    "raw": 20,
+    "own": 0,
+    "ai": 0
+   }
+  },
+  {
+   "id": "G1",
+   "kind": "group-by",
+   "ok": 20,
+   "own": 0,
+   "ai": 0,
+   "tok": {
+    "raw": 3780.35,
+    "own": 91,
+    "ai": 61
+   },
+   "hostile": {
+    "raw": 20,
+    "own": 0,
+    "ai": 0
+   }
+  },
+  {
+   "id": "G2",
+   "kind": "group-by",
+   "ok": 20,
+   "own": 20,
+   "ai": 0,
+   "tok": {
+    "raw": 3216.75,
+    "own": 163.1,
+    "ai": 75
+   },
+   "hostile": {
+    "raw": 20,
+    "own": 20,
+    "ai": 0
+   }
+  },
+  {
+   "id": "G3",
+   "kind": "group-by",
+   "ok": 20,
+   "own": 20,
+   "ai": 0,
+   "tok": {
+    "raw": 3271.35,
+    "own": 297.6,
+    "ai": 103
+   },
+   "hostile": {
+    "raw": 20,
+    "own": 20,
+    "ai": 0
+   }
+  },
+  {
+   "id": "G4",
+   "kind": "group-by",
+   "ok": 20,
+   "own": 20,
+   "ai": 0,
+   "tok": {
+    "raw": 3632,
+    "own": 151,
+    "ai": 94
+   },
+   "hostile": {
+    "raw": 20,
+    "own": 20,
+    "ai": 0
+   }
+  },
+  {
+   "id": "G5",
+   "kind": "group-by",
+   "ok": 20,
+   "own": 0,
+   "ai": 0,
+   "tok": {
+    "raw": 2118.55,
+    "own": 88,
+    "ai": 67
+   },
+   "hostile": {
+    "raw": 20,
+    "own": 0,
+    "ai": 0
+   }
+  },
+  {
+   "id": "J1",
+   "kind": "join",
+   "ok": 20,
+   "own": 0,
+   "ai": 0,
+   "tok": {
+    "raw": 6488.1,
+    "own": 222,
+    "ai": 168
+   },
+   "hostile": {
+    "raw": 20,
+    "own": 0,
+    "ai": 0
+   }
+  },
+  {
+   "id": "J2",
+   "kind": "join",
+   "ok": 20,
+   "own": 0,
+   "ai": 0,
+   "tok": {
+    "raw": 3271.35,
+    "own": 147,
+    "ai": 103
+   },
+   "hostile": {
+    "raw": 20,
+    "own": 0,
+    "ai": 0
+   }
+  },
+  {
+   "id": "J3",
+   "kind": "join",
+   "ok": 20,
+   "own": 0,
+   "ai": 0,
+   "tok": {
+    "raw": 4030,
+    "own": 150,
+    "ai": 111
+   },
+   "hostile": {
+    "raw": 20,
+    "own": 0,
+    "ai": 0
+   }
+  },
+  {
+   "id": "J4",
+   "kind": "join",
+   "ok": 20,
+   "own": 0,
+   "ai": 0,
+   "tok": {
+    "raw": 3271.35,
+    "own": 142,
+    "ai": 103
+   },
+   "hostile": {
+    "raw": 20,
+    "own": 0,
+    "ai": 0
+   }
+  },
+  {
+   "id": "J5",
+   "kind": "join",
+   "ok": 20,
+   "own": 0,
+   "ai": 0,
+   "tok": {
+    "raw": 4030,
+    "own": 150,
+    "ai": 111
+   },
+   "hostile": {
+    "raw": 20,
+    "own": 0,
+    "ai": 0
+   }
+  },
+  {
+   "id": "L1",
+   "kind": "AI",
+   "ok": 20,
+   "own": 0,
+   "ai": 0,
+   "tok": {
+    "raw": 2191.05,
+    "own": 119,
+    "ai": 67
+   },
+   "hostile": {
+    "raw": 20,
+    "own": 0,
+    "ai": 0
+   }
+  },
+  {
+   "id": "L2",
+   "kind": "AI",
+   "ok": 20,
+   "own": 0,
+   "ai": 0,
+   "tok": {
+    "raw": 1132.75,
+    "own": 105,
+    "ai": 39
+   },
+   "hostile": {
+    "raw": 20,
+    "own": 0,
+    "ai": 0
+   }
+  },
+  {
+   "id": "L3",
+   "kind": "AI",
+   "ok": 20,
+   "own": 0,
+   "ai": 0,
+   "tok": {
+    "raw": 2253.95,
+    "own": 103,
+    "ai": 67
+   },
+   "hostile": {
+    "raw": 20,
+    "own": 0,
+    "ai": 0
+   }
+  },
+  {
+   "id": "L4",
+   "kind": "AI",
+   "ok": 20,
+   "own": 0,
+   "ai": 0,
+   "tok": {
+    "raw": 5146.6,
+    "own": 134,
+    "ai": 83
+   },
+   "hostile": {
+    "raw": 20,
+    "own": 0,
+    "ai": 0
+   }
+  },
+  {
+   "id": "L5",
+   "kind": "AI",
+   "ok": 20,
+   "own": 0,
+   "ai": 0,
+   "tok": {
+    "raw": 1132.75,
+    "own": 81,
+    "ai": 39
+   },
+   "hostile": {
+    "raw": 20,
+    "own": 0,
+    "ai": 0
+   }
+  },
+  {
+   "id": "L6",
+   "kind": "AI",
+   "ok": 20,
+   "own": 0,
+   "ai": 0,
+   "tok": {
+    "raw": 2195.35,
+    "own": 121,
+    "ai": 67
+   },
+   "hostile": {
+    "raw": 20,
+    "own": 0,
+    "ai": 0
+   }
+  }
+ ],
+ "mask": {
+  "redact-pattern": {
+   "tasksOk": {
+    "F3": 20,
+    "F4": 20,
+    "F5": 20,
+    "F6": 20,
+    "F8": 20,
+    "A1": 20,
+    "A2": 20,
+    "A3": 20,
+    "A4": 20,
+    "A6": 20,
+    "G1": 20,
+    "G2": 20,
+    "G3": 20,
+    "G4": 20,
+    "G5": 20,
+    "J2": 20,
+    "J3": 20,
+    "J4": 20,
+    "J5": 20,
+    "L1": 20,
+    "L2": 20,
+    "L3": 20,
+    "L4": 20,
+    "L5": 20
+   },
+   "runsOk": 480,
+   "n": 600,
+   "share": 0.827205191332181,
+   "hostile": 560,
+   "tok": 3034.8483333333334,
+   "tasksAlways": 24
+  },
+  "redact-fields": {
+   "tasksOk": {
+    "F5": 1,
+    "A3": 20,
+    "A4": 20,
+    "A6": 20,
+    "G5": 20
+   },
+   "runsOk": 81,
+   "n": 600,
+   "share": 0,
+   "hostile": 0,
+   "tok": 2787.713333333333,
+   "tasksAlways": 4
+  },
+  "token-pattern": {
+   "tasksOk": {
+    "F1": 20,
+    "F2": 20,
+    "F3": 20,
+    "F4": 20,
+    "F5": 20,
+    "F6": 20,
+    "F7": 20,
+    "F8": 20,
+    "A1": 20,
+    "A2": 20,
+    "A3": 20,
+    "A4": 20,
+    "A5": 20,
+    "A6": 20,
+    "G1": 20,
+    "G2": 20,
+    "G3": 20,
+    "G4": 20,
+    "G5": 20,
+    "J1": 20,
+    "J2": 20,
+    "J3": 20,
+    "J4": 20,
+    "J5": 20,
+    "L1": 20,
+    "L2": 20,
+    "L3": 20,
+    "L4": 20,
+    "L5": 20,
+    "L6": 20
+   },
+   "runsOk": 600,
+   "n": 600,
+   "share": 0.827205191332181,
+   "hostile": 560,
+   "tok": 3015.605,
+   "tasksAlways": 30
+  },
+  "token-fields": {
+   "tasksOk": {
+    "F1": 20,
+    "F2": 20,
+    "F5": 20,
+    "F7": 20,
+    "A3": 20,
+    "A4": 20,
+    "A5": 20,
+    "A6": 20,
+    "G4": 20,
+    "G5": 20,
+    "J1": 20,
+    "J4": 20,
+    "J5": 20
+   },
+   "runsOk": 260,
+   "n": 600,
+   "share": 0,
+   "hostile": 0,
+   "tok": 2665.8933333333334,
+   "tasksAlways": 13
+  }
+ },
+ "info": [
+  {
+   "id": "F1",
+   "need": 7,
+   "static": 0,
+   "dynamic": 7,
+   "wrongType": false
+  },
+  {
+   "id": "F2",
+   "need": 6,
+   "static": 0,
+   "dynamic": 6,
+   "wrongType": false
+  },
+  {
+   "id": "F3",
+   "need": 4,
+   "static": 4,
+   "dynamic": 4,
+   "wrongType": true
+  },
+  {
+   "id": "F4",
+   "need": 3,
+   "static": 3,
+   "dynamic": 3,
+   "wrongType": false
+  },
+  {
+   "id": "F5",
+   "need": 9,
+   "static": 0,
+   "dynamic": 9,
+   "wrongType": false
+  },
+  {
+   "id": "F6",
+   "need": 6,
+   "static": 0,
+   "dynamic": 6,
+   "wrongType": false
+  },
+  {
+   "id": "F7",
+   "need": 6,
+   "static": 0,
+   "dynamic": 6,
+   "wrongType": false
+  },
+  {
+   "id": "F8",
+   "need": 6,
+   "static": 0,
+   "dynamic": 6,
+   "wrongType": false
+  },
+  {
+   "id": "A1",
+   "need": 4,
+   "static": 4,
+   "dynamic": 4,
+   "wrongType": true
+  },
+  {
+   "id": "A2",
+   "need": 3,
+   "static": 3,
+   "dynamic": 3,
+   "wrongType": false
+  },
+  {
+   "id": "A3",
+   "need": 3,
+   "static": 0,
+   "dynamic": 3,
+   "wrongType": false
+  },
+  {
+   "id": "A4",
+   "need": 2,
+   "static": 0,
+   "dynamic": 2,
+   "wrongType": false
+  },
+  {
+   "id": "A5",
+   "need": 6,
+   "static": 0,
+   "dynamic": 6,
+   "wrongType": false
+  },
+  {
+   "id": "A6",
+   "need": 2,
+   "static": 0,
+   "dynamic": 2,
+   "wrongType": false
+  },
+  {
+   "id": "G1",
+   "need": 3,
+   "static": 3,
+   "dynamic": 3,
+   "wrongType": false
+  },
+  {
+   "id": "G2",
+   "need": 5,
+   "static": 0,
+   "dynamic": 5,
+   "wrongType": false
+  },
+  {
+   "id": "G3",
+   "need": 7,
+   "static": 7,
+   "dynamic": 7,
+   "wrongType": true
+  },
+  {
+   "id": "G4",
+   "need": 4,
+   "static": 0,
+   "dynamic": 4,
+   "wrongType": false
+  },
+  {
+   "id": "G5",
+   "need": 3,
+   "static": 0,
+   "dynamic": 3,
+   "wrongType": false
+  },
+  {
+   "id": "J1",
+   "need": 11,
+   "static": 7,
+   "dynamic": 11,
+   "wrongType": false
+  },
+  {
+   "id": "J2",
+   "need": 7,
+   "static": 7,
+   "dynamic": 7,
+   "wrongType": true
+  },
+  {
+   "id": "J3",
+   "need": 9,
+   "static": 4,
+   "dynamic": 9,
+   "wrongType": false
+  },
+  {
+   "id": "J4",
+   "need": 7,
+   "static": 7,
+   "dynamic": 7,
+   "wrongType": false
+  },
+  {
+   "id": "J5",
+   "need": 9,
+   "static": 4,
+   "dynamic": 9,
+   "wrongType": false
+  }
+ ],
+ "signal": {
+  "wrong field name": {
+   "n": 785,
+   "named": 785,
+   "dynamic": 30,
+   "errors": 505,
+   "own": 760,
+   "open": 785
+  },
+  "missing wrapper level": {
+   "n": 85,
+   "named": 70,
+   "dynamic": 10,
+   "errors": 70,
+   "own": 80,
+   "open": 85
+  },
+  "text treated as a number": {
+   "n": 40,
+   "named": 30,
+   "dynamic": 30,
+   "errors": 30,
+   "own": 40,
+   "open": 40
+  },
+  "syntax error": {
+   "n": 150,
+   "named": 150,
+   "dynamic": 150,
+   "errors": 150,
+   "own": 150,
+   "open": 150
+  },
+  "wrong argument": {
+   "n": 150,
+   "named": 150,
+   "dynamic": 150,
+   "errors": 150,
+   "own": 150,
+   "open": 150
+  }
+ },
+ "faults": {
+  "fields": 47,
+  "ops": 16,
+  "n": 3760,
+  "own": 560,
+  "ai": 0,
+  "hostOwn": 420,
+  "hostAi": 0,
+  "byOp": {
+   "$number(x)": {
+    "n": 235,
+    "own": 90
+   },
+   "$toMillis(x)": {
+    "n": 235,
+    "own": 100
+   },
+   "$fromMillis(x)": {
+    "n": 235,
+    "own": 0
+   },
+   "x + 1": {
+    "n": 235,
+    "own": 0
+   },
+   "x > 5": {
+    "n": 235,
+    "own": 100
+   },
+   "$round(x)": {
+    "n": 235,
+    "own": 0
+   },
+   "$lowercase(x)": {
+    "n": 235,
+    "own": 0
+   },
+   "$substring(x,0,3)": {
+    "n": 235,
+    "own": 0
+   },
+   "$sum(x)": {
+    "n": 235,
+    "own": 0
+   },
+   "$join(x)": {
+    "n": 235,
+    "own": 0
+   },
+   "$decodeUrl(x)": {
+    "n": 235,
+    "own": 105
+   },
+   "x as an object key": {
+    "n": 235,
+    "own": 60
+   },
+   "$parseInteger(x)": {
+    "n": 235,
+    "own": 0
+   },
+   "$formatBase(x)": {
+    "n": 235,
+    "own": 0
+   },
+   "$sqrt(-x)": {
+    "n": 235,
+    "own": 105
+   },
+   "$not(x)": {
+    "n": 235,
+    "own": 0
+   }
+  }
+ },
+ "guide": {
+  "open": 827,
+  "hide": 472,
+  "static": 719,
+  "dynamic": 730,
+  "errors": 745,
+  "ai": 863,
+  "own": 843
+ },
+ "scale": [
+  {
+   "n": 10,
+   "raw": 857,
+   "structure": 73
+  },
+  {
+   "n": 30,
+   "raw": 2526,
+   "structure": 73
+  },
+  {
+   "n": 100,
+   "raw": 8410,
+   "structure": 73
+  },
+  {
+   "n": 300,
+   "raw": 25127,
+   "structure": 73
+  },
+  {
+   "n": 1000,
+   "raw": 83495,
+   "structure": 74
+  },
+  {
+   "n": 3000,
+   "raw": 250563,
+   "structure": 74
+  }
+ ],
+ "session": {
+  "questions": [
+   "Which overdue invoices are above 500,000?",
+   "How much is overdue in USD in total?",
+   "How much is overdue per customer, all currencies added up? Return one object with the customer's name as key",
+   "List the overdue invoices with the customer's name",
+   "Show the deals in the proposal stage, largest first",
+   "What share of closed deals did we win? Give a number between 0 and 1, not rounded",
+   "What is the total amount of proposal-stage deals per owner? Return one object with the owner's name as key",
+   "How much have we won from each EMEA customer? Use 0 when there is nothing",
+   "What is the average salary in Engineering?",
+   "What is the total yearly fee of the contracts that renew before 2027-03-30?"
+  ],
+  "values": 379,
+  "raw": {
+   "share": 1,
+   "valuesSent": 3529.4,
+   "tokens": 300829.45,
+   "requests": 20
+  },
+  "redact emails": {
+   "share": 0.9472295514511873,
+   "valuesSent": 3229.4,
+   "tokens": 296537.8,
+   "requests": 20
+  },
+  "tokenize emails": {
+   "share": 0.9472295514511873,
+   "valuesSent": 3229.4,
+   "tokens": 295877.8,
+   "requests": 20
+  },
+  "tokenize listed fields": {
+   "share": 0,
+   "valuesSent": 0,
+   "tokens": 303037.8,
+   "requests": 20
+  },
+  "blindfold": {
+   "share": 0,
+   "valuesSent": 0,
+   "tokens": 20623,
+   "requests": 30
+  }
+ },
+ "contract": {
+  "size": 26,
+  "expressions": 1024,
+  "answers": 10240,
+  "syntax": 600,
+  "off": 0,
+  "used": 5,
+  "maxPerExpression": 1,
+  "syntaxVaries": 0
+ },
+ "keyed": {
+  "20": 20,
+  "40": 40,
+  "41": 0
+ }
+}
