@@ -1,0 +1,30 @@
+services:
+  blindfold:
+    image: ghcr.io/withwillowai/blindfold-mcp:latest
+    build: .
+    init: true
+    restart: unless-stopped
+    environment:
+      BLINDFOLD_PUBLIC_URL: https://${BLINDFOLD_DOMAIN:?Set BLINDFOLD_DOMAIN in .env}
+      BLINDFOLD_KEY: ${BLINDFOLD_KEY:-}
+      BLINDFOLD_AGENT_KEY: ${BLINDFOLD_AGENT_KEY:-}
+      BLINDFOLD_INLINE_RESULTS: ${BLINDFOLD_INLINE_RESULTS:-}
+      BLINDFOLD_ALLOW_COMMANDS: ${BLINDFOLD_ALLOW_COMMANDS:-}
+    volumes:
+      - blindfold:/data
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    command: caddy reverse-proxy --from ${BLINDFOLD_DOMAIN} --to blindfold:4321
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - caddy:/data
+    depends_on:
+      - blindfold
+
+volumes:
+  blindfold:
+  caddy:

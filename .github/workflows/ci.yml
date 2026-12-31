@@ -1,0 +1,80 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm audit --omit=dev --audit-level=high
+
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+        node: [22, 24]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+      - run: npm ci
+      - run: npm test
+
+  # What people install: the packed npm package, on the oldest Node.js version it supports.
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npm pack
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22.0.0
+      - name: Install it and open the web page
+        run: |
+          npm install --global ./blindfold-mcp-*.tgz
+          cd "$RUNNER_TEMP"
+          blindfold-mcp --version
+          blindfold-mcp start --no-open &
+          for _ in $(seq 20); do curl -fs localhost:4321/healthz && break; sleep 1; done
+          curl -fs localhost:4321/ui/app.js -o app.js
+          curl -fs localhost:4321/ | grep -q Blindfold
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker build -t blindfold .
+      - name: Start it and wait until it's healthy
+        run: |
+          docker run -d --name blindfold -p 4321:4321 blindfold
+          for _ in $(seq 20); do curl -fs localhost:4321/healthz && exit 0; sleep 1; done
+          docker logs blindfold
+          exit 1

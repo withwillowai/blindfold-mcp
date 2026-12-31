@@ -1,0 +1,71 @@
+{
+  "name": "blindfold-mcp",
+  "version": "0.1.0",
+  "description": "An MCP gateway that lets AI agents work with your data without seeing it.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-apps",
+    "mcp-ui",
+    "privacy",
+    "ai-agents",
+    "gateway",
+    "oauth"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "Willow",
+    "url": "https://withwillow.ai"
+  },
+  "contributors": [
+    {
+      "name": "Shalev Shalit",
+      "url": "https://github.com/shalevshalit"
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/withwillowai/blindfold-mcp.git"
+  },
+  "homepage": "https://github.com/withwillowai/blindfold-mcp#readme",
+  "bugs": "https://github.com/withwillowai/blindfold-mcp/issues",
+  "type": "module",
+  "bin": {
+    "blindfold-mcp": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "THIRD_PARTY_LICENSES.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node --watch src/cli.ts start --no-open",
+    "start": "node src/cli.ts",
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "check": "npm run lint && npm run typecheck && npm test",
+    "prepublishOnly": "npm run check && npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "jsonata": "^2.3.3"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.12",
+    "@modelcontextprotocol/ext-apps": "^2.2.0",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "tsup": "^9.0.0",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

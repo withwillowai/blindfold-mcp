@@ -1,0 +1,25 @@
+name: Bug report
+description: Something doesn't work
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please remove private data and keys. If an agent could see data it shouldn't, [report it privately](https://github.com/withwillowai/blindfold-mcp/security/advisories/new) instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce it
+      description: The built-in demo data is a good starting point.
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: Versions
+      placeholder: Blindfold 0.1.0, Node.js 24, macOS, Claude Code 2.1.330
+    validations: { required: true }
